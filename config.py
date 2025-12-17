@@ -1,0 +1,4 @@
+bot_token = "BOT TOKEN YOZING"
+admin = ["TELEGRAM IDIYINGIZNI YOZING"]
+kanal_id = "KANAL IDNI YOZING"
+kanal_likn = "KANAL LINK YOZING"
